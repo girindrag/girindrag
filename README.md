@@ -1,0 +1,92 @@
+<div align="center">
+
+# Girindra Mohan
+
+**Cloud & IoT Engineer · Team Lead** · Pune, India  
+*8+ years engineering resilient Linux, Docker, Kubernetes, Ansible, and Azure IoT infrastructure.*
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-girindrag.github.io-F34213?style=for-the-badge&logo=githubpages&logoColor=white)](https://girindrag.github.io/)
+[![Resume](https://img.shields.io/badge/Resume-HTML%20%2F%20PDF-18181B?style=for-the-badge&logo=readthedocs&logoColor=white)](https://girindrag.github.io/resume.html)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-girindrag-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/girindrag/)
+[![Email](https://img.shields.io/badge/Email-iamgirindra%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:iamgirindra@gmail.com)
+
+[![Azure Certified](https://img.shields.io/badge/Microsoft%20Certified-Azure%20Administrator%20(AZ--104)-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/en-us/credentials/certifications/azure-administrator/)
+![Followers](https://img.shields.io/github/followers/girindrag?style=flat-square&color=18181B&labelColor=27272A)
+![Public Repos](https://img.shields.io/badge/Public%20Repos-Live%20Synced-F34213?style=flat-square)
+
+</div>
+
+---
+
+## About
+
+- **Currently**: Team Lead (Cloud & IoT Engineering) at **Connected Services Corporation Wipro** *(formerly Harman Connected Services)* — architecting edge IoT device provisioning, hardened Debian 11 container hosts, CI/CD pipelines, and Azure IoT telemetry.
+- **Previously**: System Administrator at **DXC Technology** supporting **400+ physical & virtual servers** (HP Blade & Superdome, HP-UX, RHEL, Oracle ASM) for **State Bank of India Datacenter (SBI-ITFO)** at **99.99% uptime** through **10x** scale growth.
+- **Focus Areas**: Infrastructure as Code, zero-touch Linux/edge fleet automation, observability, and practical developer/SRE learning repositories.
+
+---
+
+## Featured Case Studies & Live Repositories
+
+> **Quick Filter**: Jump to [All Public Repos](#all-public-repositories) · [IoT & Edge](#iot--edge) · [Cloud & Web](#cloud--web) · [DevOps & Automation](#devops--automation) · [Open Source & Learning](#open-source--learning) · [Enterprise Infrastructure](#enterprise-infrastructure)
+
+<!-- LIVE_REPOS:START -->
+### All Public Repositories
+
+| Repository | Category | Stack | Description | Updated |
+| :--- | :--- | :--- | :--- | :--- |
+| [`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style) | IoT & Edge | `Smali` / `Android TV` | Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center | — |
+| [`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course) | DevOps & Automation | `Python` / `Linux` | Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes | — |
+| [`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting) | DevOps & Automation | `Bash` / `Python` | Production Bash scripting curriculum for SRE & DevOps with `sysmesh-cli` patterns and PDF mastery handbook | — |
+| [`python-mastery-course`](https://github.com/girindrag/python-mastery-course) | Open Source & Learning | `Python` | 30-day hands-on Python & automation course with interactive practice CLI, exercises, tests, and cheatsheets | — |
+| [`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io) | Cloud & Web | `JavaScript` / `React` | Personal portfolio website with interactive radial dial, Skills Ring curriculum, Web Audio synth, and ATS-friendly resume | — |
+
+<details open>
+<summary><strong>Filter by Category (Click to Expand / Collapse)</strong></summary>
+
+#### IoT & Edge
+- **[`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style)** (`Smali` · Android TV) — Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center.
+
+#### DevOps & Automation
+- **[`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course)** (`Python` · Linux / Docker / K8s / Terraform) — 8-track (40-day) local DevOps mastery course with automated progress & verification CLI.
+- **[`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting)** (`Bash` · SRE) — Zero-to-production Bash scripting roadmap, hands-on scripts, and printable handbook PDF.
+
+#### Open Source & Learning
+- **[`python-mastery-course`](https://github.com/girindrag/python-mastery-course)** (`Python`) — 30-day hands-on Python automation course with `practice.py` runner, exercises, and cheatsheet.
+
+#### Cloud & Web
+- **[`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io)** (`JavaScript` · React + Vite + Tailwind) — Interactive portfolio & live resume deployed via GitHub Actions.
+
+</details>
+<!-- LIVE_REPOS:END -->
+
+### Enterprise Infrastructure
+
+Production systems architected and operated outside public repositories (full architecture breakdowns on [girindrag.github.io](https://girindrag.github.io/#work)):
+
+| System | Organization | Scope & Stack |
+| :--- | :--- | :--- |
+| **Edge IoT Fleet Automation** | Connected Services Corp. Wipro *(formerly Harman)* | Zero-touch Ansible onboarding, hardened Debian 11 Docker hosts, self-healing containers, Azure IoT Hub & edge camera feeds |
+| **SBI-ITFO Core Banking Datacenter** | DXC Technology (State Bank of India) | 24/7 operations for 400+ physical/virtual servers on HP Blade (`BL860/870/890`) & Superdome, HP-UX, RHEL, Oracle ASM, 10x scale at 99.99% uptime |
+
+---
+
+## Core Tech Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Cloud & IoT** | Microsoft Azure (`AZ-104`), Azure IoT Hub, Edge Device Provisioning, Telemetry & Camera APIs |
+| **Containers & IaC** | Docker, Kubernetes (K8s), Terraform, GitHub Actions CI/CD |
+| **Systems & OS** | Linux (`Debian 11`, `RHEL`, `Ubuntu`), `HP-UX`, Server Hardening, HP Blade & Superdome, Oracle ASM |
+| **Automation & Code** | Ansible, Bash / Shell Scripting, Python, Git |
+
+---
+
+## Credentials & Contact
+
+- **Certification**: Microsoft Certified: Azure Administrator Associate (`AZ-104`)
+- **Education**: B.E. in Information Technology — Indira College of Engineering & Computer Management, Pune University (`2016`)
+- **Portfolio**: [https://girindrag.github.io/](https://girindrag.github.io/)
+- **Resume**: [https://girindrag.github.io/resume.html](https://girindrag.github.io/resume.html) · [Direct PDF](https://girindrag.github.io/Girindra_Mohan_Resume.pdf)
+- **LinkedIn**: [linkedin.com/in/girindrag](https://www.linkedin.com/in/girindrag/)
+- **Email**: [iamgirindra@gmail.com](mailto:iamgirindra@gmail.com)
