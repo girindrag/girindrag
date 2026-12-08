@@ -33,29 +33,31 @@
 <!-- LIVE_REPOS:START -->
 ### All Public Repositories
 
-| Repository | Category | Stack | Description | Updated |
+| Repository | Category | Language | Description | Last Pushed |
 | :--- | :--- | :--- | :--- | :--- |
-| [`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style) | IoT & Edge | `Smali` / `Android TV` | Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center | — |
-| [`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course) | DevOps & Automation | `Python` / `Linux` | Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes | — |
-| [`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting) | DevOps & Automation | `Bash` / `Python` | Production Bash scripting curriculum for SRE & DevOps with `sysmesh-cli` patterns and PDF mastery handbook | — |
-| [`python-mastery-course`](https://github.com/girindrag/python-mastery-course) | Open Source & Learning | `Python` | 30-day hands-on Python & automation course with interactive practice CLI, exercises, tests, and cheatsheets | — |
-| [`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io) | Cloud & Web | `JavaScript` / `React` | Personal portfolio website with interactive radial dial, Skills Ring curriculum, Web Audio synth, and ATS-friendly resume | — |
+| [`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course) | DevOps & Automation | `Python` | Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes | 2026-12-08 |
+| [`python-mastery-course`](https://github.com/girindrag/python-mastery-course) | Open Source & Learning | `Python` | 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets | 2026-12-08 |
+| [`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io) | Cloud & Web | `JavaScript` | Personal portfolio website built with React 18, Vite, and Tailwind CSS — interactive radial dial, Skills Ring, Web Audio synth, and resume | 2026-11-25 |
+| [`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style) | IoT & Edge | `Smali` | Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center | 2026-11-22 |
+| [`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting) | DevOps & Automation | `Python` | Zero-to-production Bash scripting curriculum for SRE & DevOps with sysmesh-cli patterns and printable PDF handbook | 2026-11-21 |
 
 <details open>
-<summary><strong>Filter by Category (Click to Expand / Collapse)</strong></summary>
+<summary><strong>Browse by Category (Click to Expand / Collapse)</strong></summary>
 
 #### IoT & Edge
-- **[`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style)** (`Smali` · Android TV) — Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center.
+- **[`MI-TV-launcher-apple-style`](https://github.com/girindrag/MI-TV-launcher-apple-style)** (`Smali` · android-tv, imdb, launcher, screensaver) — Apple TV (tvOS) inspired launcher for Xiaomi Android TV with live IMDb trending screensaver, remote hotkey handling, and Control Center
 
 #### DevOps & Automation
-- **[`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course)** (`Python` · Linux / Docker / K8s / Terraform) — 8-track (40-day) local DevOps mastery course with automated progress & verification CLI.
-- **[`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting)** (`Bash` · SRE) — Zero-to-production Bash scripting roadmap, hands-on scripts, and printable handbook PDF.
-
-#### Open Source & Learning
-- **[`python-mastery-course`](https://github.com/girindrag/python-mastery-course)** (`Python`) — 30-day hands-on Python automation course with `practice.py` runner, exercises, and cheatsheet.
+- **[`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course)** (`Python` · bash, devops, docker, github-actions) — Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes
+- **[`Bash-Shell-Scripting`](https://github.com/girindrag/Bash-Shell-Scripting)** (`Python` · bash, devops, linux, shell-scripting) — Zero-to-production Bash scripting curriculum for SRE & DevOps with sysmesh-cli patterns and printable PDF handbook
 
 #### Cloud & Web
-- **[`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io)** (`JavaScript` · React + Vite + Tailwind) — Interactive portfolio & live resume deployed via GitHub Actions.
+- **[`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io)** (`JavaScript` · github-pages, portfolio, react, tailwindcss) — Personal portfolio website built with React 18, Vite, and Tailwind CSS — interactive radial dial, Skills Ring, Web Audio synth, and resume
+
+#### Open Source & Learning
+- **[`python-mastery-course`](https://github.com/girindrag/python-mastery-course)** (`Python` · automation, cli, learning, python) — 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets
+
+<sub>Auto-synced from GitHub API · 5 public repositories · Last updated 2026-12-08 20:16 UTC</sub>
 
 </details>
 <!-- LIVE_REPOS:END -->
