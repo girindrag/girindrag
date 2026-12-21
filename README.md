@@ -35,7 +35,7 @@
 
 | Repository | Category | Language | Description | Last Pushed |
 | :--- | :--- | :--- | :--- | :--- |
-| [`partydj`](https://github.com/girindrag/partydj) | Open Source & Learning | `TypeScript` | Public repository | 2026-12-14 |
+| [`partydj`](https://github.com/girindrag/partydj) | Open Source & Learning | `TypeScript` | Public repository | 2026-12-20 |
 | [`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course) | DevOps & Automation | `Python` | Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes | 2026-12-08 |
 | [`python-mastery-course`](https://github.com/girindrag/python-mastery-course) | Open Source & Learning | `Python` | 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets | 2026-12-08 |
 | [`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io) | Cloud & Web | `JavaScript` | Personal portfolio website built with React 18, Vite, and Tailwind CSS — interactive radial dial, Skills Ring, Web Audio synth, and resume | 2026-11-25 |
@@ -59,7 +59,7 @@
 - **[`partydj`](https://github.com/girindrag/partydj)** (`TypeScript`) — Public repository
 - **[`python-mastery-course`](https://github.com/girindrag/python-mastery-course)** (`Python` · automation, cli, learning, python) — 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets
 
-<sub>Auto-synced from GitHub API · 6 public repositories · Last updated 2026-12-20 08:06 UTC</sub>
+<sub>Auto-synced from GitHub API · 6 public repositories · Last updated 2026-12-21 08:51 UTC</sub>
 
 </details>
 <!-- LIVE_REPOS:END -->
