@@ -36,7 +36,6 @@
 | Repository | Category | Language | Description | Last Pushed |
 | :--- | :--- | :--- | :--- | :--- |
 | [`partydj`](https://github.com/girindrag/partydj) | Open Source & Learning | `TypeScript` | Public repository | 2026-12-25 |
-| [`gm`](https://github.com/girindrag/gm) | Open Source & Learning | `JavaScript` | Daybreak — Offline-first Morning Focus PWA installable on iPhone | 2026-12-22 |
 | [`girindrag.github.io`](https://github.com/girindrag/girindrag.github.io) | Cloud & Web | `JavaScript` | Personal portfolio website built with React 18, Vite, and Tailwind CSS — interactive radial dial, Skills Ring, Web Audio synth, and resume | 2026-12-22 |
 | [`devops-mastery-course`](https://github.com/girindrag/devops-mastery-course) | DevOps & Automation | `Python` | Hands-on 8-track (40-day) DevOps & Infrastructure mastery course covering Linux, Networking, Bash, Git, GitHub Actions, Docker, Terraform, and Kubernetes | 2026-12-08 |
 | [`python-mastery-course`](https://github.com/girindrag/python-mastery-course) | Open Source & Learning | `Python` | 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets | 2026-12-08 |
@@ -58,10 +57,9 @@
 
 #### Open Source & Learning
 - **[`partydj`](https://github.com/girindrag/partydj)** (`TypeScript`) — Public repository
-- **[`gm`](https://github.com/girindrag/gm)** (`JavaScript`) — Daybreak — Offline-first Morning Focus PWA installable on iPhone
 - **[`python-mastery-course`](https://github.com/girindrag/python-mastery-course)** (`Python` · automation, cli, learning, python) — 30-day hands-on Python & macOS automation course with interactive CLI practice runner, exercises, tests, and cheatsheets
 
-<sub>Auto-synced from GitHub API · 7 public repositories · Last updated 2026-12-25 08:58 UTC</sub>
+<sub>Auto-synced from GitHub API · 6 public repositories · Last updated 2026-12-26 08:37 UTC</sub>
 
 </details>
 <!-- LIVE_REPOS:END -->
